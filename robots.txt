@@ -1,0 +1,3 @@
+# Mientras la landing esté en pruebas no se indexa. Al lanzar: borrar la línea Disallow y la etiqueta robots de index.html.
+User-agent: *
+Disallow: /
